@@ -15,11 +15,11 @@ body {
   justify-content: space-between; /*justify-content: space-between spinge il logo all'estrema sinistra e la navigazione all'estrema destra.*/
   align-items: center; 
   padding: 16px 32px;
-  background-color: #67a0fc;
+  background-color: #001639;
 }
 
 .logo {
-  color: #02242d;
+  color: #8fcdff;
   font-size: 1.4rem;
   font-weight: bold;
   text-decoration: none;
@@ -33,18 +33,20 @@ body {
 }
 
 .nav-list a {
-  color: #02242d;
+  color: #8fcdff;
   text-decoration: none;
   font-weight: 500;
 }
 
 .nav-list a:hover,
 .nav-list a.active {
-  color: #006089;
+  color: #3392bb;
 }
+
 /* Sezione Hero */
 .hero {
-  background-color: #d6ede7; /* verde acqua chiaro come nell'esempio */
+  background-color: #80b1ff; 
+  background-image: linear-gradient(rgba(255, 255, 255, 0.65), rgba(255, 255, 255, 0.65)), url("https://paoloniceramiche.it/wp-content/uploads/2023/09/Forest-Ice-rivestimento-in-bicottura-rettificato-effetto-foglie-blu-e-verde-25-x-75-cm-di-PaulCo.jpg");
   text-align: center;
   padding: 64px 20px;
 }
@@ -57,7 +59,7 @@ body {
 
 .hero p {
   font-size: 1.1rem;
-  color: #475569;
+  color: #1e293b;
   max-width: 600px;
   margin: 0 auto 32px auto;
 }
@@ -73,7 +75,7 @@ body {
 .btn {
   display: inline-block;
   padding: 12px 24px;
-  background-color: #02242d; /* scuro come "Iscriviti ora" */
+  background-color: #02242d; 
   color: #ffffff;
   text-decoration: none;
   border-radius: 6px;
@@ -94,4 +96,35 @@ body {
 
 .btn-secondary:hover {
   background-color: #f1f5f9;
+}
+
+.layout {
+  background-color: #e2f0ff;
+  color: #02242d;
+  margin: 0 auto 32px auto;
+  display: flex;
+  gap: 32px;
+  max-width: 1100px;
+  padding: 32px 20px;
+}
+
+main {
+    flex:3;
+}
+
+aside {
+    flex: 1;
+}
+
+.cards {
+    display: flex;
+    gap: 16px;
+}
+
+.card {
+    flex: 1;
+    background-color: #a7d9ff;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    padding: 20px;
 }
