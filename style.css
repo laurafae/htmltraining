@@ -128,3 +128,11 @@ aside {
     border-radius: 8px;
     padding: 20px;
 }
+
+.percorso-list {
+    padding-left: 20px;
+}
+.percorso-list li {
+    margin-bottom: 12px;
+    margin-top: 12px;
+}
