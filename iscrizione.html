@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page | Web Training</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="site-header">
+      <a href="./index.html" class="logo">Web Training</a>
+
+      <nav>
+        <ul class="nav-list">
+          <li><a href="./index.html" class="active">Home</a></li>
+          <li><a href="./corsi.html">Corsi</a></li>
+          <li><a href="./iscrizione.html">Iscrizione</a></li>
+        </ul>
+      </nav>
+    </header>
+<section class="hero">
+    <h1>Iscrizione</h1>
+    <p>Compila il modulo: ti ricontatteremo entro due giorni lavorativi.</p>
+    </section>
+    <div class="layout">
+        <main>
+            <section class="form-box">
+                    <form action="#" method="post">
+                    <label for="nome">Nome e Cognome</label>
+                    <input type="text" id="nome" name="nome" required>
+                    
+                    <label for="email">Email</label>           
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="corso">Scegli un corso</label>
+                    <select id="corso" name="corso">
+                        <option value="HTML">HTML e CSS</option>
+                        <option value="Javascript">Javascript</option>
+                        <option value="Python">Python</option>
+                        <option value="React">React</option>
+                    </select>
+                    <label for="base">Base</label>
+                    <input type="radio" name="livello" value="base" checked>
+                    <label for="intermedio">Intermedio</label>
+                    <input type="radio" name="livello" value="intermedio">
+                    <textarea id="note" name="note" rows="4"></textarea>
+                    <input type="checkbox" id="privacy" name="privacy" required>
+                    </form>
+                </section>
+        </main>
+        <!--sidebar-->
+        <aside>
+            <section>
+                <h2>Link Utili</h2>
+                <ul>
+                    <li><a href="./corsi.html">Elenco dei corsi</a></li>
+                    <li><a href="./moduli.html">Moduli di iscrizione</a></li>
+                    <li><a href="./mdn.html">MDN Web Docs</a></li>
+                </ul>
+            </section>
+            <section>
+                <dl><h3>Glossario</h3></dl>
+                <br>    
+                <dt><h4>HTML:</h4></dt>
+                <dd class="spiega">Il linguaggio che descrive la struttura di una pagina.</dd>
+                <br>
+                <dt><h4>CSS</h4></dt>
+                <dd class=spiega>Il linguaggio che ne definisce lo stile.</dd>
+            </section>
+        </aside>
+    </div>
+<footer>
+    <section class="contatti">
+        <h3>Contatti</h3>
+        <p>Via Esempio 1, 00100 Roma</p>
+        <p><a href=mailto:info@example.com>info@example.com</a></p>
+        <p><a href="tel:06 1234 5678">06 1234 5678</a></p>
+    </section>
+    <p>© 2026 Web Training. Tutti i diritti riservati.</p>
+</footer>
+</body>
+</html>
