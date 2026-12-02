@@ -194,3 +194,28 @@ footer {
     color: #02242d;
     background-image: linear-gradient(rgba(255, 255, 255, 0.65), rgba(255, 255, 255, 0.65)), url("https://paoloniceramiche.it/wp-content/uploads/2023/09/Forest-Ice-rivestimento-in-bicottura-rettificato-effetto-foglie-blu-e-verde-25-x-75-cm-di-PaulCo.jpg");
 }
+
+.form-group {
+    display: flex ;
+    flex-direction: column;
+    gap:6px;
+}
+
+.form-box form {
+  display: flex; 
+  flex-direction: column; 
+  gap: 18px;
+  background-color: #a7d9ff;
+  border: 1px solid #000000;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px;
+  border: 1px solid #02242d;
+  border-radius: 6px;
+  font-family: inherit;
+}
