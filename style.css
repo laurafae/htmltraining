@@ -115,6 +115,8 @@ main {
 .cards {
     display: flex;
     gap: 16px;
+    margin: 6px;
+    margin-top: 12px;
 }
 
 .card {
